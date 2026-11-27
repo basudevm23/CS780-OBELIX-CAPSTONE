@@ -2,6 +2,8 @@
 
 > CS780 (Deep Reinforcement Learning) Capstone Project, IIT Kanpur · Prof. Ashutosh Modi · Jan–Apr 2026
 
+Problem Statement: https://github.com/Exploration-Lab/CS780-OBELIX 
+
 This project trains **OBELIX**, a simulated box-pushing robot, with reinforcement learning. It revisits Mahadevan & Connell's 1991 OBELIX robot, one of the earliest demonstrations of RL on real hardware. The robot must **find, attach to, and push a box** to the arena boundary, using only 18 binary sensor bits. The box may be static, blinking, or moving.
 
 I implemented and benchmarked six RL algorithms, progressing from tabular methods to recurrent PPO. I extended PPO with temporal memory and reward shaping to handle partial observability and sparse rewards.
