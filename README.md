@@ -6,8 +6,6 @@ This project trains **OBELIX**, a simulated box-pushing robot, with reinforcemen
 
 I implemented and benchmarked six RL algorithms, progressing from tabular methods to recurrent PPO. I extended PPO with temporal memory and reward shaping to handle partial observability and sparse rewards.
 
-**Demo video:** _add link_ · **Report:** _add link_
-
 ---
 
 ## The Environment
@@ -86,22 +84,6 @@ Final Codabench leaderboard rank (test phase): **62**
 - **Curriculum learning:** Level 1 → 3, introducing walls later
 - **Potential-based reward shaping** and a softer collision penalty
 - **Continuous action spaces** for smoother steering towards a moving target
-
----
-
-## Running the Code
-
-```bash
-# install dependencies
-pip install -r requirements.txt
-
-# train an agent
-python agent.py
-
-# play the environment manually
-python manual_play.py
-```
-_Update the commands to match the repository's actual scripts and arguments._
 
 ---
 
